@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — YAKUZA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-mark">YAKU<span>ZA</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" data-page="home">Home</a></li>
+      <li><a href="shop.html" data-page="shop">Shop</a></li>
+      <li><a href="shop.html" data-page="collections">Collections</a></li>
+      <li><a href="about.html" data-page="about">About</a></li>
+      <li><a href="contact.html" data-page="contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon-btn" data-search-open aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      </button>
+      <a href="cart.html" class="nav-icon-btn" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7.5-4.6-10-9.2C.3 8.1 2 4.5 5.6 4c2-.3 3.8.7 5 2.3.9-1.6 2.9-2.6 4.9-2.3 3.6.5 5.3 4.1 3.6 7.8-2.5 4.6-10.1 9.2-10.1 9.2z"/></svg>
+        <span class="cart-count" data-wish-count>0</span>
+      </a>
+      <a href="cart.html" class="nav-icon-btn" aria-label="Shopping bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="nav-scrim"></div>
+
+<div class="search-overlay">
+  <button class="search-close">Close ✕</button>
+  <div class="search-box">
+    <input type="text" placeholder="Search the catalogue…" autocomplete="off">
+    <div class="search-results"></div>
+  </div>
+</div>
+
+<header class="about-hero" style="background-image:url('https://picsum.photos/seed/ykz-about-hero/1800/1200')">
+  <div class="about-hero-inner">
+    <p class="eyebrow">Est. Underground</p>
+    <h1>THIS<br>IS THE<br>CODE.</h1>
+  </div>
+</header>
+
+<section class="about-block reveal">
+  <div class="about-media"><img src="https://picsum.photos/seed/ykz-about-1/900/1100" alt="YAKUZA studio"></div>
+  <div class="about-text">
+    <p class="eyebrow">Origin</p>
+    <h2>Born From The Street, Not The Boardroom</h2>
+    <p>YAKUZA started as a name scrawled on the back of a jacket, worn by people who never asked permission to stand out. No focus groups, no trend chasing — just heavyweight fabric, sharp silhouettes, and a refusal to look like everyone else. Every piece is designed the way it's worn: with intent.</p>
+  </div>
+</section>
+
+<section class="about-block reverse reveal">
+  <div class="about-media"><img src="https://picsum.photos/seed/ykz-about-2/900/1100" alt="YAKUZA production"></div>
+  <div class="about-text">
+    <p class="eyebrow">Philosophy</p>
+    <h2>Individuality Is The Only Uniform</h2>
+    <p>We build for people who move through the city like they own it — confident, unbothered, impossible to categorize. YAKUZA is not a costume. It's armor for self-expression, cut from the same discipline as the culture that raised it: hip-hop, street art, late-night Tokyo, and everything in between.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">What We Stand For</p>
+        <h2>The Values</h2>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="values-grid reveal">
+      <div class="value-card">
+        <div class="value-num">01</div>
+        <h4>Individuality</h4>
+        <p>No two people wear YAKUZA the same way. That's the point.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-num">02</div>
+        <h4>Confidence</h4>
+        <p>Every cut and print is built to be worn loud, without apology.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-num">03</div>
+        <h4>Rebellion</h4>
+        <p>We ignore the rulebook. Trends fade — the code doesn't.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-num">04</div>
+        <h4>Street Culture</h4>
+        <p>Rooted in the neighborhoods, sounds, and nights that shaped us.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="statement reveal">
+  <div class="wrap">
+    <p>Self-expression isn't a phase. <span class="accent">It's the uniform.</span></p>
+  </div>
+</section>
+
+<section class="newsletter reveal">
+  <div class="wrap">
+    <h2>Join The Family</h2>
+    <p>Early access to drops, restocks, and the stuff we don't announce anywhere else.</p>
+    <form class="newsletter-form" data-newsletter-form>
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+    <div class="form-msg"></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-mark">YAKU<span>ZA</span></div>
+        <p style="color:var(--grey); font-size:14px; max-width:280px;">Premium streetwear for those who refuse to blend in. Designed and dropped in small batches.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="shop.html">T-Shirts</a>
+        <a href="shop.html">Hoodies</a>
+        <a href="shop.html">Jackets</a>
+        <a href="shop.html">Pants</a>
+        <a href="shop.html">Accessories</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Yakuza</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+        <a href="shop.html">Shop All</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <p>support@yakuza-wear.com</p>
+        <p>+91 98765 43210</p>
+        <p>Mon–Sat, 10am–7pm IST</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> YAKUZA. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="contact.html">Instagram</a>
+        <a href="contact.html">TikTok</a>
+        <a href="contact.html">X</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
